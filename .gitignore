@@ -1,0 +1,27 @@
+# Esse arquivo foi gerado por IA para acelerar o deploy do projeto Node.js
+# Este diretório é recriado com o comando "npm install"
+node_modules/
+
+# Arquivos de variáveis de ambiente
+# Contém dados sensíveis como senhas de banco de dados e chaves de API
+.env
+
+# Logs gerados pela aplicação ou pelo npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Arquivos de configuração de IDEs e editores
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
+
+# Diretórios de build (caso use TypeScript ou um bundler no futuro)
+dist/
+build/
